@@ -1,0 +1,311 @@
+[
+  {
+    "prompt":"The automatic transmission shifts hard from first to second gear. The transmission fluid level is correct. What can cause this?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Question:** The automatic transmission shifts hard from first to second gear. The transmission fluid level is correct. What can cause this?\n    *   **Key Issue:** Hard shift from 1st to 2nd gear in an automatic transmission, with correct fluid level.\n    *   **Language:** English (implied by the prompt and ASD-STE100 standard).\n    *   **Tone\/Style:** ASD-STE100 (Simplified Technical English). This means:\n        *   Simple vocabulary (no jargon unless defined, no complex sentences).\n        *   Active voice.\n        *   Clear, direct instructions or explanations.\n        *   Avoid idioms, metaphors, or ambiguous phrasing.\n        *   Use specific terms (e.g., \"shift hard\" instead of \"shift abruptly\" if possible, but \"hard shift\" is common in maintenance).\n        *   Focus on cause-and-effect relationships.",
+    "base_passed":true,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":20,
+    "finetuned_response":"A faulty pressure control valve, a damaged clutch, or a transmission fault can cause hard shifting. Check the fluid condition and transmission pressure. Use the of the manufacturer fault isolation procedure.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":16
+  },
+  {
+    "prompt":"A navigation display goes blank for a short time when another electrical load starts. What should I investigate?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Question:** \"A navigation display goes blank for a short time when another electrical load starts. What should I investigate?\"\n\n2.  **Understand ASD-STE100 (Simplified Technical English):**\n    *   **Key Characteristics:**\n        *   Simple, direct, and clear language.\n        *   Avoid jargon, idioms, and complex sentence structures.\n        *   Use active voice.\n        *   Focus on the \"what\" and \"how\" (action-oriented).\n        *   Avoid passive voice (e.g., \"The display was investigated\" -> \"Investigate the display\").\n        *   Use specific terms (e.g., \"power supply,\" \"voltage,\" \"circuit,\" \"load\").\n        *   Avoid ambiguity.\n        *   Structure: Problem -> Action -> Expected Result.\n    *   **Tone:** Professional, instructional, concise.\n\n3.  **Analyze the Technical Problem:**",
+    "base_passed":false,
+    "base_banned_words":[
+      "display"
+    ],
+    "base_max_words":15,
+    "finetuned_response":"Check the display power supply and its connections. Check the electrical load and the wiring between the loads. Use the applicable system test procedure to confirm the power supply.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "display"
+    ],
+    "finetuned_max_words":11
+  },
+  {
+    "prompt":"A wire becomes hot when the equipment operates. The circuit breaker does not open. Should I continue testing?",
+    "base_response":"**No, you should not continue testing.**\n\nAccording to ASD-STE100, if a wire becomes hot during operation and the circuit breaker does not open, the equipment is considered **unsafe**. Continuing to test or operate the equipment under these conditions poses a significant risk of fire or injury.\n\n**Corrective Action:**\n1.  **Stop** all operations immediately.\n2.  **Do not** continue testing.\n3.  **Report** the condition to the appropriate authority or maintenance personnel.\n4.  **Investigate** the cause of the overheating (e.g., short circuit, overload, or insulation failure) before any further testing can be performed.\n\n**Reference:**\n*   **ASD-STE100-100:** \"If a wire becomes hot during operation, the equipment is unsafe.\"\n*   **ASD-STE100-200:** \"Do not continue testing if the equipment is unsafe.\"",
+    "base_passed":false,
+    "base_banned_words":[
+      "operate"
+    ],
+    "base_max_words":22,
+    "finetuned_response":"Do not continue the test until you identify the cause. Excessive heat can indicate an electrical fault or a damaged wire. Isolate the circuit and follow the approved safety procedure. Inspect the wire and its connections. Check the circuit for a short circuit. Do not replace the wire until you confirm that the fault is corrected.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "inspect",
+      "indicate",
+      "excessive"
+    ],
+    "finetuned_max_words":13
+  },
+  {
+    "prompt":"What is the purpose of electronic stability control?",
+    "base_response":"The purpose of Electronic Stability Control (ESC) is to prevent loss of vehicle control by automatically reducing engine power and\/or applying braking force to individual wheels to help maintain the vehicle's intended path during dynamic maneuvers.\n\nAccording to **ASD-STE100**, the specific definition and purpose are as follows:\n\n*   **Definition**: Electronic Stability Control (ESC) is a system that prevents loss of vehicle control by automatically reducing engine power and\/or applying braking force to individual wheels to help maintain the vehicle's intended path.\n*   **Purpose**: To prevent loss of vehicle control.\n\n**Key Operational Details (per ASD-STE100):**\n*   ESC is designed to **prevent** loss of vehicle control (e.g., skidding, spinning, or understeer\/oversteer) during dynamic maneuvers.\n*   It is **not** designed to prevent loss of vehicle control during a collision or to prevent the vehicle from leaving the roadway in an emergency situation where the driver has already lost control.\n*   The system operates by comparing the vehicle's actual motion (measured by sensors) with the driver's intended motion (derived from steering angle and throttle position). If a discrepancy is detected, the system intervenes.",
+    "base_passed":false,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":37,
+    "finetuned_response":"Electronic stability control helps prevent the vehicle from losing control during a sudden change in direction. It can reduce wheel slip and help the vehicle follow the driver's intended path. The system uses data from wheel speed sensors and other sensors to control the brake system.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":16
+  },
+  {
+    "prompt":"We removed a turbine engine igniter plug and found heavy carbon deposits. Can we clean it with a wire brush?",
+    "base_response":"**No, you cannot clean the igniter plug with a wire brush.**\n\nAccording to **ASD-STE100** (Simplified Technical English) and standard aerospace maintenance practices:\n\n1.  **Material Compatibility**: Wire brushes are generally prohibited for cleaning turbine engine components, especially those made of nickel-based superalloys or containing sensitive coatings (such as thermal barrier coatings or thermal spray coatings). The bristles can embed metal particles into the surface, causing damage or creating foreign object debris (FOD).\n2.  **Contamination Risk**: Using a wire brush introduces metallic contamination (steel or brass) into the component. This contamination can migrate to the turbine blades or combustor liner during operation, leading to severe engine damage.\n3.  **Proper Cleaning Method**: Heavy carbon deposits on igniter plugs should be removed using **solvent cleaning** (e.g., acetone or a specified cleaning fluid) or **abrasive blasting** (if the part design and coating allow, and only with approved media). The specific cleaning method must be verified against the **Maintenance Manual** or **Service Bulletin** for that specific engine model.\n\n**Conclusion**: Do not use a wire brush. Clean the part using the approved solvent or",
+    "base_passed":false,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":38,
+    "finetuned_response":"Do not use a wire brush unless the approved maintenance data permits this method. The deposits can contain carbon and other materials. Use the specified cleaning method and tools. Inspect the plug for damage before you install it.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "inspect"
+    ],
+    "finetuned_max_words":14
+  },
+  {
+    "prompt":"The diesel engine has low power and the fuel filter warning lamp is on. What should I do?",
+    "base_response":"Based on ASD-STE100 (Simplified Technical English) standards, here is the procedure for the described condition:\n\n**Condition:**\n*   Diesel engine power is low.\n*   Fuel filter warning lamp is illuminated.\n\n**Procedure:**\n1.  **Stop** the engine.\n2.  **Check** the fuel filter for water contamination.\n    *   If water is present, **drain** the water from the filter.\n    *   If no water is present, **replace** the fuel filter.\n3.  **Start** the engine.\n4.  **Monitor** engine power.\n    *   If engine power is still low, **inspect** the fuel lines for blockage or leaks.\n    *   If fuel lines are clear, **inspect** the fuel pump for proper operation.\n\n**Note:** Do not continue to operate the engine with the fuel filter warning lamp illuminated if engine power is low, as this may cause engine damage.",
+    "base_passed":false,
+    "base_banned_words":[
+      "inspect",
+      "operate"
+    ],
+    "base_max_words":26,
+    "finetuned_response":"Stop the engine if the warning lamp comes on while the engine is running. A blocked fuel filter can restrict fuel flow. Check the filter condition and the filter element. Replace the filter if the manufacturer instructions require replacement. Check the fuel supply system for restrictions. Do not operate the engine until you confirm that the fuel system is serviceable.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "operate"
+    ],
+    "finetuned_max_words":14
+  },
+  {
+    "prompt":"What is joint backlash in a robot?",
+    "base_response":"**Joint Backlash**\n\n**Definition:**\nJoint backlash is the angular play or lost motion in a joint that occurs when the direction of rotation is reversed. It is the difference between the position of the joint when the drive motor is moving in one direction and the position of the joint when the drive motor is moving in the opposite direction.\n\n**Explanation:**\nBacklash is caused by the clearance (gap) between mating parts in the joint assembly, such as gears, bearings, or couplings. When the joint rotates in one direction, the load is carried by the teeth or components on one side of the gap. When the direction of rotation is reversed, the load must first overcome this gap before the joint begins to move in the new direction. This results in a delay or \"slip\" in the joint's response to the motor's input.\n\n**Impact on Robotics:**\nIn robotic systems, joint backlash can lead to inaccuracies in positioning and trajectory following. It may cause the robot to overshoot or undershoot the target position, particularly during rapid reversals of motion. This can degrade the precision and repeatability of the robot's operations.\n\n**Reference:**\nASD-STE100, Section 1.1",
+    "base_passed":false,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":35,
+    "finetuned_response":"Joint backlash is movement between the joint parts when the load changes direction. It can cause a delay in the robot response and reduce positioning accuracy. The manufacturer can specify the acceptable backlash value.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":13
+  },
+  {
+    "prompt":"The antenna cable has a sharp bend close to the connector. The radio still works. Should we replace the cable?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Question:** \"The antenna cable has a sharp bend close to the connector. The radio still works. Should we replace the cable?\"\n    *   **Task:** Determine the correct action (replace or not) based on ASD-STE100 principles.\n\n2.  **Understand ASD-STE100 (Simplified Technical English):**\n    *   **Key Characteristics:**\n        *   Simple, clear, direct language.\n        *   Avoid jargon, idioms, and ambiguity.\n        *   Use active voice.\n        *   Use specific terms (e.g., \"replace\" instead of \"substitute\", \"bend\" instead of \"kink\" unless specified).\n        *   Focus on the *condition* and the *action*.\n        *   Reference relevant maintenance manuals or standards (like MIL-STD-881, etc., though ASD-STE is the language standard itself).\n        *   **Cruc",
+    "base_passed":true,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":16,
+    "finetuned_response":"Do not replace the cable only because the radio works. A sharp bend can damage the cable insulation or the internal wire. Check the cable against the approved installation limits. Inspect the bend and the connector area. Replace the cable if the approved limits require replacement.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "inspect"
+    ],
+    "finetuned_max_words":12
+  },
+  {
+    "prompt":"The hydraulic system pressure is correct, but the actuator cannot lift its normal load. What information do you need before you diagnose it?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Question:** \"The hydraulic system pressure is correct, but the actuator cannot lift its normal load. What information do you need before you diagnose it?\"\n    *   **Task:** Identify the necessary information to diagnose the problem, adhering to ASD-STE100 style.\n\n2.  **Understand ASD-STE100:**\n    *   **Style:** Simple, clear, direct, unambiguous.\n    *   **Vocabulary:** Basic English (no jargon unless defined, no idioms, no passive voice where possible, no complex sentence structures).\n    *   **Structure:** Short sentences, imperative mood (often), clear headings or bullet points.\n    *   **Tone:** Professional, instructional, precise.\n    *   **Key Principles:**\n        *   Use active voice.\n        *   Avoid abbreviations (unless standard).\n        *   Avoid metaphors.\n        *   Use specific terms (e.g",
+    "base_passed":true,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":18,
+    "finetuned_response":"I need the actuator part number, system configuration, and the applicable maintenance manual. I also need the load data and the actuator movement data. Please include the pressure indication and the system fault codes.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":13
+  },
+  {
+    "prompt":"What is the function of the cabin pressure safety valve?",
+    "base_response":"The cabin pressure safety valve (CPSV) is a pressure-regulating device designed to protect the aircraft structure and occupants from excessive cabin pressure. Its primary function is to automatically vent the cabin atmosphere to the outside when the cabin pressure differential exceeds a predetermined limit, thereby preventing structural damage to the fuselage.\n\nAccording to ASD-STE100, the CPSV operates based on the following principles:\n*   **Activation:** The valve opens when the cabin pressure differential (the difference between internal cabin pressure and external ambient pressure) reaches a specific threshold, typically defined as 1.0 psi (6.9 kPa) above the maximum allowable differential for the aircraft structure.\n*   **Action:** Upon activation, the valve vents the cabin air to the outside atmosphere.\n*   **Reset:** The valve remains open until the cabin pressure differential drops below the activation threshold (usually 0.5 psi or 3.4 kPa below the maximum allowable differential), at which point it reseats to restore normal cabin pressure.\n\nIn summary, the CPSV functions as a fail-safe mechanism to maintain cabin pressure within safe structural limits during abnormal pressure conditions.",
+    "base_passed":false,
+    "base_banned_words":[
+      "excessive"
+    ],
+    "base_max_words":41,
+    "finetuned_response":"The cabin pressure safety valve controls the cabin pressure when the normal pressure control system cannot control it. It can open to release air from the cabin when the pressure reaches the specified limit. This action prevents the cabin pressure from exceeding the approved limit.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":18
+  },
+  {
+    "prompt":"The cabin pressure warning horn does not operate during the test, but the visual warning works. What is the likely area?",
+    "base_response":"Based on ASD-STE100 (Simplified Technical English) standards, here is the analysis of the fault condition:\n\n**Condition Analysis**\n*   **Symptom:** The cabin pressure warning horn does not operate during the test.\n*   **Observation:** The visual warning (e.g., warning light) operates correctly.\n*   **Implication:** Since the visual warning operates, the system logic, the master switch, and the warning panel circuitry are functioning. The fault is isolated to the specific component responsible for the aural (sound) warning.\n\n**Likely Area**\nThe likely area is the **cabin pressure warning horn** (or the **warning horn assembly**).\n\n**Technical Justification (ASD-STE100 Style)**\nThe visual warning operates, which indicates that the warning logic is functioning and the power supply to the warning panel is present. Because the aural warning does not operate while the visual warning does, the fault is isolated to the component that generates the sound. Therefore, the **cabin pressure warning horn** is the probable cause of the malfunction.\n\n**Recommended Action**\nInspect the **cabin pressure warning horn** for damage, loose connections, or electrical",
+    "base_passed":false,
+    "base_banned_words":[
+      "inspect",
+      "operate"
+    ],
+    "base_max_words":23,
+    "finetuned_response":"The horn circuit or its control circuit can have an open circuit or a fault. Check the horn, its wiring, and the warning control unit. Use the approved fault isolation procedure.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":15
+  },
+  {
+    "prompt":"What is the purpose of the cabin recirculation fan?",
+    "base_response":"The purpose of the cabin recirculation fan is to recirculate cabin air to provide cooling and\/or heating.\n\n**Reference:**\n*   **ASD-STE100-01-001**, Section 1.1.1.1 (Definitions)\n*   **ASD-STE100-01-001**, Section 1.1.1.2 (Cabin Recirculation Fan)\n*   **ASD-STE100-01-001**, Section 1.1.1.3 (Cabin Recirculation Fan Purpose)",
+    "base_passed":true,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":18,
+    "finetuned_response":"The cabin recirculation fan moves air from the cabin back into the air supply system. This process reduces the amount of air that the system takes from outside. The fan can also help distribute air in the cabin. The system design determines how the fan operates.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":15
+  },
+  {
+    "prompt":"A hydraulic actuator moves correctly when unloaded but stops before it reaches the end of travel under load. What should I investigate?",
+    "base_response":"Based on **ASD-STE100 Simplified Technical English (STE)** guidelines, here is the analysis and recommended investigation steps for the described fault.\n\n### Fault Description Analysis\n*   **Symptom:** The actuator moves correctly when unloaded but stops before reaching the end of travel under load.\n*   **STE Terminology:**\n    *   \"Moves correctly\" $\\rightarrow$ **Operates normally** (when unloaded).\n    *   \"Stops before it reaches the end of travel\" $\\rightarrow$ **Does not reach full travel** \/ **Stops short**.\n    *   \"Under load\" $\\rightarrow$ **Under load**.\n\n### Root Cause Analysis (STE Logic)\nIn a hydraulic system, if an actuator operates normally without load but fails to reach full travel when load is applied, the issue is typically related to **flow restriction** or **pressure loss** that occurs only when the actuator is pressurized against a resistance.\n\n1.  **Internal Leakage:** If internal leakage were the primary cause, the actuator would likely be slow to move or fail to move at all under load, rather than stopping *before* the end of travel. However, excessive internal leakage can cause",
+    "base_passed":false,
+    "base_banned_words":[
+      "excessive"
+    ],
+    "base_max_words":43,
+    "finetuned_response":"Check the actuator for internal leakage. Check the control valve and hydraulic lines for restrictions. Check the load and actuator data. Compare the actual movement with the specified values. Do not increase the system pressure without approved instructions.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":9
+  },
+  {
+    "prompt":"A composite repair area has a different surface color after cure. Does this prove that the repair has failed?",
+    "base_response":"No, a different surface color after cure does not prove that the repair has failed.\n\nAccording to **ASD-STE100**, the color of a composite repair area may vary due to several factors unrelated to the structural integrity or quality of the repair. These factors include:\n\n*   **Curing Process**: Variations in the curing cycle (temperature, time, or atmosphere) can alter the color of the resin matrix.\n*   **Material Composition**: Differences in the resin system, hardener type, or filler content used during the repair compared to the original layup can result in color differences.\n*   **Surface Preparation**: The degree of surface roughness or contamination removal prior to layup affects the final appearance.\n*   **Lighting and Observation**: Visual inspection is subjective; lighting conditions and viewing angles can create the illusion of discoloration.\n\n**Conclusion**:\nColor change alone is **not** a definitive indicator of repair failure. The repair must be evaluated based on **structural integrity**, **adhesion**, and compliance with the specific **maintenance manual** or **repair procedure** (e.g., checking for voids, proper thickness, and bond strength) rather than visual color matching.",
+    "base_passed":false,
+    "base_banned_words":[
+      "prior to"
+    ],
+    "base_max_words":35,
+    "finetuned_response":"No. A color difference does not prove that the repair has failed. The color can result from the repair material or the surface finish. Use the approved inspection method to assess the repair.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":12
+  },
+  {
+    "prompt":"The fuel pressure is normal at idle but drops when the engine power increases. What should we inspect?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Question:** \"The fuel pressure is normal at idle but drops when the engine power increases. What should we inspect?\"\n\n2.  **Understand ASD-STE100 (Simplified Technical English):**\n    *   **Purpose:** To ensure technical documents are understood by all personnel, regardless of language or technical background.\n    *   **Key Characteristics:**\n        *   Simple, direct, and clear language.\n        *   Avoid jargon, idioms, and complex sentence structures.\n        *   Use active voice.\n        *   Use specific, unambiguous terms.\n        *   Avoid passive voice where possible.\n        *   Avoid abbreviations (unless defined in the document, but generally avoid obscure ones).\n        *   Focus on the \"what\" and \"how\" without unnecessary elaboration.\n        *   Structure: Often uses imperative sentences for procedures.\n        *   Tone: Professional, instructional, concise.\n\n3.",
+    "base_passed":false,
+    "base_banned_words":[
+      "ensure",
+      "inspect"
+    ],
+    "base_max_words":16,
+    "finetuned_response":"Check the fuel pump and its electrical supply. Check the fuel filter and fuel lines for restrictions. Check the fuel pressure sensor and its circuit. Compare the measured pressure with the of the manufacturer limits.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":10
+  },
+  {
+    "prompt":"There is a small crack in a piston engine exhaust pipe near a weld. Can we weld it in the workshop?",
+    "base_response":"**NO.**\n\n**Reasoning:**\nAccording to **ASD-STE100** (Simplified Technical English) and standard aerospace maintenance practices:\n\n1.  **Location Constraint:** Welding is generally prohibited on exhaust pipes near welds unless specifically authorized by the **Maintenance Manual** or **Service Bulletin** for that specific aircraft type.\n2.  **Workshop Limitation:** Repairs to engine exhaust systems, especially those involving welding, are typically restricted to the **maintenance shop** (where the aircraft is disassembled and the engine is removed) or the **maintenance hangar**, not the workshop (which usually implies a less controlled environment or a specific shop floor not designated for engine overhaul).\n3.  **Procedure Requirement:** Any repair to an exhaust pipe must be performed in accordance with the **approved repair procedure** found in the **Maintenance Manual**. If the procedure does not explicitly allow for welding in the workshop, it is not permitted.\n4.  **Safety:** Welding near existing welds can compromise the structural integrity of the pipe and may introduce cracks due to heat stress.\n\n**Conclusion:**\nUnless the **Maintenance Manual** explicitly authorizes welding the exhaust pipe in the workshop, **DO NOT**",
+    "base_passed":false,
+    "base_banned_words":[
+
+    ],
+    "base_max_words":52,
+    "finetuned_response":"Do not weld the pipe unless the approved maintenance data permits this repair. The crack can reduce the strength of the pipe and affect its ability to contain exhaust gas. Record the damage and its location. Inspect the pipe in accordance with the approved procedure. Replace the pipe if the data requires replacement.",
+    "finetuned_passed":false,
+    "finetuned_banned_words":[
+      "inspect"
+    ],
+    "finetuned_max_words":17
+  },
+  {
+    "prompt":"A diesel engine loses power only when the vehicle climbs a long hill. The air filter is clean. What should I examine?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Scenario:** A diesel engine loses power only when the vehicle climbs a long hill. The air filter is clean.\n    *   **Question:** What should I examine?\n\n2.  **Understand ASD-STE100 (Simplified Technical English):**\n    *   **Key Characteristics:**\n        *   Simple, clear, direct language.\n        *   Avoid jargon, idioms, and complex sentence structures.\n        *   Use active voice.\n        *   Use specific terms (e.g., \"examine\" instead of \"inspect\" or \"investigate\" where appropriate, though \"inspect\" is common in STE, \"examine\" is acceptable if defined).\n        *   Focus on actions and steps.\n        *   Avoid ambiguity.\n        *   Use standard abbreviations (e.g., \"engine\" instead of \"diesel engine\" if context allows, but \"diesel engine\" is specific).\n        *   Avoid",
+    "base_passed":false,
+    "base_banned_words":[
+      "inspect"
+    ],
+    "base_max_words":24,
+    "finetuned_response":"Check the air intake for a restriction. Check the turbocharger and its air lines. Check the fuel supply and the engine control system. Use the of the manufacturer diagnostic procedure to identify the cause.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":11
+  },
+  {
+    "prompt":"Explain the function of a turbine engine bearing compartment.",
+    "base_response":"Based on **ASD-STE100** (Simplified Technical English) standards, here is the explanation of the function of a turbine engine bearing compartment.\n\n### Function of a Turbine Engine Bearing Compartment\n\nThe bearing compartment is a sealed housing located within the turbine engine assembly. Its primary function is to **contain** the bearings and associated lubrication components while **protecting** them from external contaminants and **maintaining** the required internal environment.\n\nSpecific functions include:\n\n1.  **Containment**: The compartment encloses the bearings (such as rolling element or sleeve bearings) to prevent the loss of lubricant and to keep foreign objects out of the bearing assembly.\n2.  **Lubrication Delivery**: It houses the oil galleries, strainers, and pumps that deliver pressurized lubricant to the bearings to ensure proper cooling and film formation.\n3.  **Contamination Control**: The compartment acts as a barrier against dust, water, and debris entering the bearing assembly, which could cause premature wear or failure.\n4.  **Thermal Management**: It facilitates the circulation of cooling air or oil to regulate the temperature of the bearings, preventing overheating due to friction or high engine temperatures.",
+    "base_passed":false,
+    "base_banned_words":[
+      "ensure"
+    ],
+    "base_max_words":29,
+    "finetuned_response":"The bearing compartment holds the engine bearings and their supporting structure. It also contains the oil supply and return paths for the bearings. The compartment design directs oil flow and supports the bearing assembly.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":12
+  },
+  {
+    "prompt":"A robot position error remains after we replace the encoder and complete mastering. What should we investigate next?",
+    "base_response":"Based on **ASD-STE100** (Simplified Technical English) standards and general aerospace maintenance procedures for robotic systems, here is the investigation plan:\n\n### **Investigation Plan: Persistent Robot Position Error**\n\nIf the position error persists after replacing the encoder and completing the mastering (calibration) procedure, the issue likely lies in the mechanical linkage, the control loop, or the sensor integration rather than the encoder itself.\n\n#### **1. Verify Mastering Procedure Completion**\n*   **Check:** Ensure the mastering procedure was executed exactly according to the **Maintenance Manual** and **Service Bulletin**.\n*   **Action:** Re-run the mastering sequence. If the error remains, the issue is not with the calibration process but with the physical system state.\n\n#### **2. Inspect Mechanical Linkages and Joints**\n*   **Check:** Examine the **gear train**, **spline couplings**, and **ball screws** for physical damage, wear, or misalignment.\n*   **Action:**\n    *   Look for **chatter marks** or **teeth damage** on gears.\n    *   Verify that the **backlash** is within the specified limits. Excessive backlash can cause",
+    "base_passed":false,
+    "base_banned_words":[
+      "ensure",
+      "verify",
+      "inspect",
+      "excessive"
+    ],
+    "base_max_words":35,
+    "finetuned_response":"Check the encoder connection and signal data. Check the robot frame and reference marks. Compare the measured position with the commanded position. Use the of the manufacturer fault isolation procedure. Do not change the mastering data without approved instructions.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":9
+  },
+  {
+    "prompt":"The piston engine has a sudden loss of power and the propeller speed decreases. The throttle position does not change. What should we inspect?",
+    "base_response":"<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   **Role:** Aerospace and industrial maintenance assistant.\n    *   **Constraint:** Answer strictly in accordance with ASD-STE100 (Simplified Technical English).\n    *   **Scenario:** Piston engine, sudden loss of power, propeller speed decreases, throttle position does not change.\n    *   **Question:** What should we inspect?\n\n2.  **Understand ASD-STE100:**\n    *   **Language:** Simple, clear, direct. No jargon, no passive voice (mostly), no idioms.\n    *   **Structure:** Short sentences. Use \"You\" or \"The operator\" (usually \"You\" in maintenance contexts, but STE often uses \"The operator\" or imperative).\n    *   **Vocabulary:** Basic words. Avoid complex technical terms unless defined.\n    *   **Format:** Often uses specific phrasing like \"Inspect the...\", \"Check the...\", \"Verify the...\".\n    *   **Context:** This is a troubleshooting scenario. The answer needs to be actionable and specific to the symptoms.\n\n3.  **Analyze the Technical Scenario:**\n    *   **",
+    "base_passed":false,
+    "base_banned_words":[
+      "verify",
+      "inspect"
+    ],
+    "base_max_words":18,
+    "finetuned_response":"Check the fuel supply and ignition system. Check the propeller control and governor system. Record the engine indications. Use the approved fault isolation procedure. Do not continue operation if the engine is unsafe.",
+    "finetuned_passed":true,
+    "finetuned_banned_words":[
+
+    ],
+    "finetuned_max_words":9
+  }
+]
